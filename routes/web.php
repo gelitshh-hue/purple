@@ -7,6 +7,8 @@ use App\Http\Controllers\OrderController;
 use App\Http\Controllers\ProductController;
 use Illuminate\Support\Facades\Route;
 
+Route::get('/', function () { return view('admin.indxe');});
+
 // Admin routes go here
 Route::group(['prefix' => 'admin', 'as' => 'admin.'], function () {
     // Admin dashboard route
@@ -54,3 +56,8 @@ Route::group(['prefix' => 'admin', 'as' => 'admin.'], function () {
     });
 
 });
+
+
+
+
+
